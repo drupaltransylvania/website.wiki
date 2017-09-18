@@ -1,2 +1,0 @@
-# DrupalCamp Transylvania website documentation
-This is the repository for [DrupalCamp Transylvania](drupaltransylvania.camp) website. The website is under development right now. You can see how to set up the website locally and some other things about the development.
